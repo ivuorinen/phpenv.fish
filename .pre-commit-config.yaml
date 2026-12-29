@@ -76,7 +76,7 @@ repos:
 
   # Security scanning
   - repo: https://github.com/bridgecrewio/checkov.git
-    rev: '3.4.15'
+    rev: '3.4.17'
     hooks:
       - id: checkov
         args:
